@@ -1,16 +1,16 @@
 {
-    "version": "0.4.83",
+    "version": "0.4.84",
     "description": "SSH client with terminal, SFTP, port forwarding and an AI assistant",
     "homepage": "https://motty.page/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/t8y2/motty/releases/download/v0.4.83/motty-0.4.83-windows-amd64.zip",
-            "hash": "7782171d042942d2bab6521f23ebb6d2a2d5509c64fe806ce7172420be8e1737"
+            "url": "https://github.com/t8y2/motty/releases/download/v0.4.84/motty-0.4.84-windows-amd64.zip",
+            "hash": "279d7b21816d94a115d5aed46fbeec2920edb32a9dfa5f16a360a5cd7c103cff"
         },
         "arm64": {
-            "url": "https://github.com/t8y2/motty/releases/download/v0.4.83/motty-0.4.83-windows-arm64.zip",
-            "hash": "44014a6328af25d642670b2bc4ee543220cf3a2a5ca0cf60d4c9c2af8eeab2d7"
+            "url": "https://github.com/t8y2/motty/releases/download/v0.4.84/motty-0.4.84-windows-arm64.zip",
+            "hash": "8aab03f45a411cbba491e3dcc857587d794a9c8f883bf6b5eb53d81b5dc8625e"
         }
     },
     "shortcuts": [
