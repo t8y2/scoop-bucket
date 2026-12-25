@@ -1,16 +1,16 @@
 {
-    "version": "0.6.84",
+    "version": "0.6.85",
     "description": "Open-source database management tool",
     "homepage": "https://github.com/t8y2/dbx",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-  "url": "https://github.com/t8y2/dbx/releases/download/v0.6.84/DBX_0.6.84_x64-setup.exe",
-  "hash": "dd08780f415188fb5e074a129627c266dec7892fb9d370a322476420d3b1a715"
+  "url": "https://github.com/t8y2/dbx/releases/download/v0.6.85/DBX_0.6.85_x64-setup.exe",
+  "hash": "fa094b21cdbbf98b3ecb037455e10047f952c325516b6cf09c85b7d7a6cf12b0"
         },
         "arm64": {
-  "url": "https://github.com/t8y2/dbx/releases/download/v0.6.84/DBX_0.6.84_arm64-setup.exe",
-  "hash": "23bde791bc86f724fc1aee5c39b8874c88a85c77a1882cc2e76846792aaf31a1"
+  "url": "https://github.com/t8y2/dbx/releases/download/v0.6.85/DBX_0.6.85_arm64-setup.exe",
+  "hash": "62f7b0a6a2fe60356d7390f591e9367e392389e6bab3a0e59eb2a1690a5b8b2a"
         }
     },
     "innosetup": false,
